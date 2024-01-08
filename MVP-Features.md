@@ -1,9 +1,13 @@
-### Here are a few features for the MVP:
+### MVP Features
+Here are a few features for the MVP:
+
 1. Sign in, up, and out
 2. View posts
 3. Like posts
 4. Comment on posts
-### Obviously there should also be more features:
+### Ideal Features
+Obviously there should also be more features:
+
 - Add users as friends
 - Post images
 - Create groups
@@ -12,4 +16,4 @@
 - Notifications
 - Light/dark mode
 
-These could be added as time permits.
+These could be added as time permits. 
