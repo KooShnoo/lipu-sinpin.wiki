@@ -78,3 +78,60 @@ lipu sinpin will use redux to manage frontend state. Here's an example of what t
 }
 
 ```
+
+the interface may look like this:
+```ts
+interface User {
+  id: number;
+  username: string;
+  email: string;
+  pfp_url: string;
+  birthday: string;
+  status: string;
+  location: string;
+  bio: string;
+}
+
+interface Post {
+  id: number;
+  author_id: number;
+  body: string;
+}
+
+interface Comment {
+  id: number;
+  author_id: number;
+  post_id: number;
+  body: string;
+}
+
+interface EntityState<T> {
+  byId: Record<number, T>;
+  allIds: number[];
+}
+
+interface UIState {
+  loading: boolean;
+  modal: boolean;
+}
+
+interface ErrorsState {
+  login: string[];
+  postForm: string[];
+}
+
+interface SessionState {
+  currentUserId: number | null;
+}
+
+interface RootState {
+  entities: {
+    users: EntityState<User>;
+    posts: EntityState<Post>;
+    comments: EntityState<Comment>;
+  };
+  ui: UIState;
+  errors: ErrorsState;
+  session: SessionState;
+}
+```
