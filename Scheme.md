@@ -14,13 +14,20 @@ The database may end up looking something like this when it's done:
 | `location`        | string   |                            |
 | `bio`             | text     |                            |
 
-
 ## `posts` table
 | **column**  | **type** | **details**                    |
 |-------------|----------|--------------------------------|
 | `id`        | bigint   | not null, primary key          |
-| `body`      | text     | not null                       |
 | `author_id` | integer  | not null, indexed, foreign key |
+| `body`      | bigint   | not null                       |
+
+## `comments` table
+| **column**  | **type** | **details**                    |
+|-------------|----------|--------------------------------|
+| `id`        | bigint   | not null, primary key          |
+| `author_id` | bigint   | not null, indexed, foreign key |
+| `post_id`   | bigint   | not null, indexed, foreign key |
+| `body`      | text     | not null                       |
 
 ## `friends` joins table
 | **column**    | **type** | **details**                    |
