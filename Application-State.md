@@ -65,8 +65,8 @@ lipu sinpin will use redux to manage frontend state. Here's an example of what t
     },
   },
     ui: {
-    loading: true/false,
-    modal: true/false
+    loading: boolean,
+    modal: boolean
   },
   errors: {
     login: ["Invalid credentials."],
