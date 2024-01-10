@@ -2,13 +2,13 @@
 Here are a few features for the MVP:
 
 1. Sign in, up, and out
-2. View posts
-3. Like posts
+2. Make and view posts
+3. Friend users
 4. Comment on posts
 ### Ideal Features
 Obviously there should also be more features:
 
-- Add users as friends
+- Like posts and comments
 - Post images
 - Create groups
 - User profiles
