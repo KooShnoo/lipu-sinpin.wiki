@@ -8,7 +8,6 @@ The database may end up looking something like this when it's done:
 | `email`           | string   | not null, indexed, unique  |
 | `password_digest` | string   | not null                   |
 | `session_token`   | string   | not null, indexed, unique  |
-| `pfp_url`         | string   | pfp means"profile picture" |
 | `birthday`        | string   |                            |
 | `status`          | string   |                            |
 | `location`        | string   |                            |
