@@ -12,7 +12,6 @@ lipu sinpin will use redux to manage frontend state. Here's an example of what t
           id: 1,
           username: "user1",
           email: "user1@example.com",
-          pfp_url: "/path/to/pfp1.jpg",
           birthday: "1990-01-01",
           status: "active",
           location: "City1",
@@ -22,7 +21,6 @@ lipu sinpin will use redux to manage frontend state. Here's an example of what t
           id: 2,
           username: "user2",
           email: "user2@example.com",
-          pfp_url: "/path/to/pfp2.jpg",
           birthday: "1995-05-05",
           status: "inactive",
           location: "City2",
@@ -35,12 +33,12 @@ lipu sinpin will use redux to manage frontend state. Here's an example of what t
       byId: {
         101: {
           id: 101,
-          author_id: 1,
+          authorId: 1,
           body: "Post body 1"
         },
         102: {
           id: 102,
-          author_id: 2,
+          authorId: 2,
           body: "Post body 2"
         },
       },
@@ -50,14 +48,14 @@ lipu sinpin will use redux to manage frontend state. Here's an example of what t
       byId: {
         1001: {
           id: 1001,
-          author_id: 1,
-          post_id: 101,
+          authorId: 1,
+          postId: 101,
           body: "Comment on post 101"
         },
         1002: {
           id: 1002,
-          author_id: 2,
-          post_id: 102,
+          authorId: 2,
+          postId: 102,
           body: "Comment on post 102"
         },
       },
@@ -85,7 +83,6 @@ interface User {
   id: number;
   username: string;
   email: string;
-  pfp_url: string;
   birthday: string;
   status: string;
   location: string;
@@ -94,14 +91,14 @@ interface User {
 
 interface Post {
   id: number;
-  author_id: number;
+  authorId: number;
   body: string;
 }
 
 interface Comment {
   id: number;
-  author_id: number;
-  post_id: number;
+  authorId: number;
+  postId: number;
   body: string;
 }
 
