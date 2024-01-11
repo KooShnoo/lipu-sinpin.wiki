@@ -25,13 +25,11 @@
 + `DELETE /api/posts/:id` - remove a post
 
 ### `comments`
-+ `GET /api/posts/:id/comments` - returns comments for a post
 + `GET /api/comments/:id` - view a comment
 + `POST /api/comments` - create a comment
 + `PATCH /api/comments/:id` - edit a comment
 + `DELETE /api/comments/:id` - remove a comment
 
 ### `friends`
-+ `GET /api/users/:id/friends` - view a users' friends
 + `POST /api/friends` - friend a user
 + `DELETE /api/friends/:id` - unfriend a user
