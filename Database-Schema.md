@@ -1,4 +1,4 @@
-# Potential Database Scehema
+# Potential Database Schema
 The database may end up looking something like this when it's done:
 ## `users` table
 | **column**        | **type** | **details**                |
