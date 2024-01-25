@@ -35,3 +35,35 @@
 ### `friends`
 + `POST /api/friends` - friend a user
 + `DELETE /api/friends/:id` - unfriend a user
+
+as reported by rails: 
+```
+                         Prefix Verb   URI Pattern                                                                                       Controller#Action
+                           root GET    /                                                                                                 static_pages#frontend_index
+             rails_health_check GET    /up(.:format)                                                                                     rails/health#show
+                  api_analytics GET    /api/analytics(.:format)                                                                          api/analytics#show {:format=>:json}
+                      api_users GET    /api/users(.:format)                                                                              api/users#index {:format=>:json}
+                                POST   /api/users(.:format)                                                                              api/users#create {:format=>:json}
+                       api_user GET    /api/users/:id(.:format)                                                                          api/users#show {:format=>:json}
+                                PATCH  /api/users/:id(.:format)                                                                          api/users#update {:format=>:json}
+                                PUT    /api/users/:id(.:format)                                                                          api/users#update {:format=>:json}
+                    api_session GET    /api/session(.:format)                                                                            api/sessions#show {:format=>:json}
+                                DELETE /api/session(.:format)                                                                            api/sessions#destroy {:format=>:json}
+                                POST   /api/session(.:format)                                                                            api/sessions#create {:format=>:json}
+                      api_posts GET    /api/posts(.:format)                                                                              api/posts#index {:format=>:json}
+                                POST   /api/posts(.:format)                                                                              api/posts#create {:format=>:json}
+                       api_post GET    /api/posts/:id(.:format)                                                                          api/posts#show {:format=>:json}
+                                PATCH  /api/posts/:id(.:format)                                                                          api/posts#update {:format=>:json}
+                                PUT    /api/posts/:id(.:format)                                                                          api/posts#update {:format=>:json}
+                                DELETE /api/posts/:id(.:format)                                                                          api/posts#destroy {:format=>:json}
+                   api_comments POST   /api/comments(.:format)                                                                           api/comments#create {:format=>:json}
+                    api_comment GET    /api/comments/:id(.:format)                                                                       api/comments#show {:format=>:json}
+                                PATCH  /api/comments/:id(.:format)                                                                       api/comments#update {:format=>:json}
+                                PUT    /api/comments/:id(.:format)                                                                       api/comments#update {:format=>:json}
+                                DELETE /api/comments/:id(.:format)                                                                       api/comments#destroy {:format=>:json}
+                    api_friends POST   /api/friends(.:format)                                                                            api/friends#create {:format=>:json}
+                     api_friend DELETE /api/friends/:id(.:format)                                                                        api/friends#destroy {:format=>:json}
+                      api_likes POST   /api/likes(.:format)                                                                              api/likes#create {:format=>:json}
+                            api DELETE /api/posts/:postId/likes(.:format)                                                                api/likes#destroy {:format=>:json}
+                                GET    /*path(.:format)                                                                                  static_pages#frontend_other
+```
