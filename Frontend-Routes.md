@@ -1,4 +1,6 @@
 ## Frontend Routes
+the initial plan for frontend routes looked like this:
+
 + `/`
   + `SplashPage`
 + `/signin`
