@@ -24,6 +24,8 @@
 + `PATCH /api/posts/:id` - edit a post
 + `DELETE /api/posts/:id` - remove a post
 
+## not implemented
+
 ### `comments`
 + `GET /api/comments/:id` - view a comment
 + `POST /api/comments` - create a comment
