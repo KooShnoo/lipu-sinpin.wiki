@@ -1,5 +1,9 @@
 # MVP Features
-Here are a few features for the MVP:
+Currently, the features I've got include hosting, auth, a readme, profiles, posts, likes, light/dark theme, and images.
+
+What follows is the original plan for features:
+
+#### Here are a few features for the MVP:
 
 ### 1. Hosting (~1 day)
 The website will be hosted and accessible from the internet.
